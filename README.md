@@ -2,6 +2,12 @@
 
 Rust、Axum、PostgreSQLで実装したシングル公演用のチケット販売サイトです。購入画面はTypeScriptとReactで実装し、Viteのビルド結果をAxumが配信します。Docker Composeの初期設定はローカルのテスト環境です。
 
+## 開発体制
+
+本リポジトリは共同開発です。田中優輝は、本番運用中の公開サイト（React / TypeScript / Vite / Supabase / Cloudflare Pages 構成）について、仕様設計とフロントエンド開発を担当しています。具体的には、来場者向けの予約画面（ゾーン選択・人数入力・申込フォーム）、当日のQRコード受付と座席自動割り当ての画面、スタッフ用管理画面、公演紹介ページの実装と、自動テストの整備を行いました。
+
+なお、現在のmainブランチは Rust（Axum）+ PostgreSQL + React / TypeScript / Vite 構成への移行版です。本番運用中の公開サイトは React / TypeScript / Vite / Supabase / Cloudflare Pages 構成です。
+
 ## 起動
 
 Docker DesktopまたはDocker EngineとComposeを起動し、リポジトリのルートで実行します。この手順で起動するのはデモ版です。
